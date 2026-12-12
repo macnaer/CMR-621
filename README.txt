@@ -28,3 +28,10 @@ Credits:
 	Other:
 		jQuery (jquery.com)
 		Responsive Tools (github.com/ajlkn/responsive-tools)
+Project Features:
+
+- Responsive single-page website layout.
+- Modal-style navigation between pages.
+- Interactive depth effect.
+- Pre-styled HTML elements.
+- Font Awesome icons.
